@@ -7,7 +7,7 @@
 1. Clonar el proyecto
 
    ```
-   docker-compose up -d
+   git clone https://github.com/RACF3008/nest-tesloshop.git
    ```
 
 2. Realizar la instalación de dependencias
